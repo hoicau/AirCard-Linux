@@ -1,5 +1,7 @@
 # AirCard-Linux
 
+> Please notice that Apple has patched the underlying airlift exploit since iOS 27.2 beta 3, which means you should never use it with a device whose version is higher than iOS 27.2 Beta 3.
+
 Native Linux **Wallet card artwork customization**, with a Rust CLI and egui desktop app.
 Prepare an image, select a card on your paired iPhone, apply the background, and restore
 its original artwork from a private local backup.
